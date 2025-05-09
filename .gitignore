@@ -1,0 +1,17 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Logs and environments
+*.log
+*.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code config
+.vscode/
