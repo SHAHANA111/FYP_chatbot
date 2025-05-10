@@ -21,6 +21,7 @@ Open Folder in VS Code
 Run: code . (opens VS Code in this folder)
 
 Create Virtual Environment
+python -m uvicorn backend.main:app --reload
 
 bash
 python -m venv venv
@@ -187,3 +188,40 @@ Frontend (Streamlit)	15 mins
 Testing & Debugging	15-30 mins
 Total	~1.5 hours
 
+--------------------------------------------------------------------
+
+using react !!!
+
+folder structure:
+
+chatbot/
+├── backend/                      ← Your current backend (keep it)
+│   ├── build_vectorstore.py
+│   ├── rag_pipeline.py
+│   └── main.py                   ← New: FastAPI server
+│
+├── frontend/                     ← New: Vite React frontend
+│   ├── src/
+│   └── ...
+│
+├── auth-server/                  ← New: Node.js server for login
+│   ├── index.js
+│   └── models/User.js
+│
+├── faiss_store/
+├── data/
+├── requirements.txt
+└── README.md
+
+
+
+backend command to run :
+python -m uvicorn backend.main:app --reload 
+
+but before this enable the virtual enviroment using 
+venv\Scripts\activate
+
+command for frontend 
+npm run dev 
+
+make sure these two are running stimultaneously on two separaet terminals
