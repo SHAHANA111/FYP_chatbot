@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import axios from "axios";
 import { Link, useNavigate } from "react-router-dom";
-import logo from "../assets/react.svg";
 import "./Chat.css";
+import Navbar from "../components/Navbar";
 
 export default function Chat() {
   const [question, setQuestion] = useState("");
@@ -26,20 +26,11 @@ export default function Chat() {
 
   return (
     <div>
-      <nav style={styles.navbar}>
-        <div style={styles.logoContainer}>
-          <img src={logo} alt="GCUF Logo" style={styles.logo} onClick={() => navigate("/")} />
-        </div>
-        <div style={styles.links}>
-          <Link to="/about" style={styles.link}>About Us</Link>
-          <Link to="/feedback" style={styles.link}>Feedback</Link>
-          <Link to="/login" style={styles.button}>Login</Link>
-          <Link to="/register" style={styles.button}>Register</Link>
-        </div>
-      </nav>
+    
+    <Navbar />
 
       <div className="chat-container">
-        <h1 className="chat-heading">🎓 GCUF Chatbot</h1>
+        <h1 className="chat-heading">🎓Context Aware GCUF Chatbot</h1>
         <div className="chat-messages">
           {messages.map((m, i) => (
             <div

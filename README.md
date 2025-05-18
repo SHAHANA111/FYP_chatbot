@@ -224,4 +224,13 @@ venv\Scripts\activate
 command for frontend 
 npm run dev 
 
-make sure these two are running stimultaneously on two separaet terminals
+auth-server command(login/registration wala backend)
+chatbot/auth-server me ja kr 
+npx nodemon server.js
+
+
+make sure these two are running stimultaneously on two separate terminals
+
+gppgle app passowrd :
+jbrg ytqb jsnt alvn
+use with or without spaces
