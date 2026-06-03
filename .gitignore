@@ -1,17 +1,40 @@
 # Ignore virtual environments
 venv/
 env/
+.venv/
 
 # Bytecode
 __pycache__/
 *.py[cod]
+*.pyc
 
 # Logs and environments
 *.log
 *.env
+logs/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
 # VS Code config
 .vscode/
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+
+# FAISS store
+faiss_store/
+
+# Node modules
+node_modules/
+dist/
